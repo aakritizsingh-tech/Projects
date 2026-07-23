@@ -42,3 +42,8 @@ To provide operations managers and team leads with real-time visibility into pro
 
 ## 📊 Screenshots / Demos
 
+Executive Overview- https://github.com/aakritizsingh-tech/Projects/blob/main/Executive%20Overview.PNG
+Production Dasboard- https://github.com/aakritizsingh-tech/Projects/blob/main/Production%20Analysis.PNG
+Quality Dashboard-https://github.com/aakritizsingh-tech/Projects/blob/main/Quality%20Dashboard.PNG
+Delivery Dashboard-https://github.com/aakritizsingh-tech/Projects/blob/main/Delivery%20Dashboard.PNG
+
